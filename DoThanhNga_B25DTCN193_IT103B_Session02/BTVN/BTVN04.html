@@ -12,11 +12,11 @@
         let bookName = prompt("Mời nhập tên sách:").trim().toUpperCase();
         let borrowName = prompt("Nhập tên người mượn sách:").trim().toUpperCase();
         let favorite_level = +prompt("Nhập mức độ yêu thích sách(1-không thích,5-Rất thích):");
-        if (favorite_level === 5 || favorite_level === 4) {
+        if (favorite_level == 5 || favorite_level == 4) {
             console.log("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
-        } else if (favorite_level === 3) {
+        } else if (favorite_level == 3) {
             console.log("Sách này khá ổn, có thể mượn");
-        } else if (favorite_level === 2 || favorite_level === 1) {
+        } else if (favorite_level == 2 || favorite_level == 1) {
             console.log("Sách này bạn có thể cân nhắc mượn lại sau");
         } else {
             console.log("Thông tin của bạn hợp lệ");
