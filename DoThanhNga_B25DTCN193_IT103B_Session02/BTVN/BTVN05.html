@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTVN05</title>
+</head>
+
+<body>
+    <script>
+        let bookName = prompt("Mời nhập tên sách:").trim().toUpperCase();
+        let book_status = prompt("Nhập trạng thái sách hiện tại(có sẵn-đã mượn):").trim().toLowerCase();
+        let publishYear = +prompt("Nhập năm xuất bản:");
+        if (book_status === "có sẵn" && 2026 - publishYear <= 5) {
+            console.log("Sách này mới và có sẵn để mượn");
+        } else if (book_status === "đã mượn" && 2026 - publishYear <= 10) {
+            console.log("Sách này đã mượn nhưng khá mới, có thể mượn lại sau");
+        } else if (book_status === "đã mượn" && 2026 - publishYear > 10) {
+            console.log("Sách này đã mượn và khá cũ");
+        } else if (book_status === "có sẵn" && 2026 - publishYear > 5) {
+            console.log("Sách này có sẵn nhưng đã lâu năm");
+        } else {
+            console.log("Thông tin sách không hợp lệ");
+        }
+    </script>
+</body>
+
+</html>
